@@ -1,0 +1,8 @@
+.venv/
+.pytest_cache/
+__pycache__/
+data/
+results/
+sv_model
+sv_model.exe
+sv_model.hpp

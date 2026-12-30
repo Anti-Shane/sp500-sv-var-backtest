@@ -1,0 +1,3 @@
+model,days,breaches,mean_quantile_loss
+Stochastic volatility,252,4,0.031228081956001425
+20-day Gaussian benchmark,252,7,0.037449300495003404
